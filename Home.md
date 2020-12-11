@@ -2,6 +2,9 @@ Welcome to the CruzCatersYouPython wiki!
 
 Cahier des charges: https://docs.google.com/document/d/1HIaJUSiE3cVyLqbHtLH2ZBoaiIuCMvb4sn8dL1Tx0HA/edit#heading=h.r9ko0dcbqkwm
 
-![UML Diagram](https://user-images.githubusercontent.com/47248597/101324703-f26f4780-386a-11eb-8fe1-52c239baf905.png)
+### UML DIAGRAM
+![UML Diagram](https://user-images.githubusercontent.com/47248597/101893888-aba08b00-3ba5-11eb-9b5d-e86c929a8a94.png)
 
 Un client peut avoir plusieurs commandes. Un menu consiste d’un ou plusieurs plats venant d’une liste d’idées, et il faut être présent pour que le client puisse commander.
+
+### ARCHITECTURE DIAGRAM
