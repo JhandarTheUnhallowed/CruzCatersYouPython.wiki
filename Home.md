@@ -9,3 +9,5 @@ Un client peut avoir plusieurs commandes. Un menu consiste d’un ou plusieurs p
 
 ### ARCHITECTURE DIAGRAM
 ![Architecture Diagram](https://user-images.githubusercontent.com/47248597/101914835-1614f380-3bc5-11eb-84c0-44f9f3dd6530.png)
+
+L'utilisateur peut changer la liste d'idées des plats, créer le menu de la semaine, ou soumettre une commande par l'interface graphique. Le GUI communique l'information de l'utilisateur au backend de l'application, qui sauvegarde cette information dans la base de données (en forme des fichiers txt).
